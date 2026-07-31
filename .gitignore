@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+
+# Proprietary modelling data must never be committed.
+obs_data.csv
+artist_panel_data.csv
+artists_origins_merged.csv
+Data/
+data/
