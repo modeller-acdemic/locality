@@ -1,0 +1,4 @@
+Variable,Est.,Error,CI,Pd,Effect,Relative Change %
+Log distance,-0.479915871371326,0.002541719057216538,"[-0.485, -0.475]",1.0,doubling distance,"-0.283 [-0.285, -0.281]"
+Language match,1.6765955862825341,0.004722506993727172,"[1.667, 1.686]",1.0,vs no language match,"4.347 [4.298, 4.397]"
+Production centrism,2.677441788126798,0.061003829172789535,"[2.558, 2.797]",1.0,1% increase,"0.027 [0.026, 0.028]"
